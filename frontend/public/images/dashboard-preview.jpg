@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <!-- Dashboard Background -->
+  <rect width="1200" height="800" fill="#f8fafc" rx="8" ry="8" />
+  
+  <!-- Dashboard Header -->
+  <rect x="0" y="0" width="1200" height="60" fill="#ffffff" rx="8" ry="8" stroke="#e2e8f0" stroke-width="1" />
+  <text x="30" y="38" font-family="Arial" font-size="20" font-weight="bold" fill="#334155">Personal Budget Dashboard</text>
+  
+  <!-- Navigation Sidebar -->
+  <rect x="0" y="60" width="220" height="740" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" />
+  
+  <!-- Nav Items -->
+  <rect x="0" y="120" width="220" height="50" fill="#f1f5f9" />
+  <text x="25" y="150" font-family="Arial" font-size="16" fill="#334155">Dashboard</text>
+  
+  <text x="25" y="200" font-family="Arial" font-size="16" fill="#64748b">Transactions</text>
+  <text x="25" y="250" font-family="Arial" font-size="16" fill="#64748b">Budgets</text>
+  <text x="25" y="300" font-family="Arial" font-size="16" fill="#64748b">Reports</text>
+  <text x="25" y="350" font-family="Arial" font-size="16" fill="#64748b">Goals</text>
+  <text x="25" y="400" font-family="Arial" font-size="16" fill="#64748b">Settings</text>
+  
+  <!-- Main Content Area -->
+  <rect x="240" y="80" width="940" height="700" fill="#f8fafc" rx="8" ry="8" />
+  
+  <!-- Summary Cards -->
+  <rect x="260" y="100" width="280" height="120" fill="#ffffff" rx="8" ry="8" stroke="#e2e8f0" stroke-width="1" />
+  <text x="280" y="130" font-family="Arial" font-size="16" fill="#64748b">Total Balance</text>
+  <text x="280" y="170" font-family="Arial" font-size="24" font-weight="bold" fill="#334155">£4,250.00</text>
+  <circle cx="500" cy="150" r="30" fill="#e2f8f4" />
+  <path d="M490,150 L500,140 L510,150 L500,160 Z" fill="#10b981" />
+  
+  <rect x="560" y="100" width="280" height="120" fill="#ffffff" rx="8" ry="8" stroke="#e2e8f0" stroke-width="1" />
+  <text x="580" y="130" font-family="Arial" font-size="16" fill="#64748b">Monthly Income</text>
+  <text x="580" y="170" font-family="Arial" font-size="24" font-weight="bold" fill="#334155">£2,840.00</text>
+  <circle cx="800" cy="150" r="30" fill="#e2f8f4" />
+  <path d="M790,150 L800,140 L810,150" stroke="#10b981" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  
+  <rect x="860" y="100" width="280" height="120" fill="#ffffff" rx="8" ry="8" stroke="#e2e8f0" stroke-width="1" />
+  <text x="880" y="130" font-family="Arial" font-size="16" fill="#64748b">Monthly Expenses</text>
+  <text x="880" y="170" font-family="Arial" font-size="24" font-weight="bold" fill="#334155">£1,654.00</text>
+  <circle cx="1100" cy="150" r="30" fill="#fee2e2" />
+  <path d="M1090,150 L1100,160 L1110,150" stroke="#ef4444" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  
+  <!-- Spending Chart -->
+  <rect x="260" y="240" width="580" height="320" fill="#ffffff" rx="8" ry="8" stroke="#e2e8f0" stroke-width="1" />
+  <text x="280" y="270" font-family="Arial" font-size="18" font-weight="bold" fill="#334155">Spending Overview</text>
+  
+  <!-- Chart Axes -->
+  <line x1="280" y1="500" x2="800" y2="500" stroke="#e2e8f0" stroke-width="2" />
+  <line x1="280" y1="500" x2="280" y2="300" stroke="#e2e8f0" stroke-width="2" />
+  
+  <!-- Chart Bars -->
+  <rect x="320" y="400" width="40" height="100" fill="#3b82f6" rx="4" ry="4" />
+  <rect x="380" y="420" width="40" height="80" fill="#3b82f6" rx="4" ry="4" />
+  <rect x="440" y="380" width="40" height="120" fill="#3b82f6" rx="4" ry="4" />
+  <rect x="500" y="350" width="40" height="150" fill="#3b82f6" rx="4" ry="4" />
+  <rect x="560" y="430" width="40" height="70" fill="#3b82f6" rx="4" ry="4" />
+  <rect x="620" y="370" width="40" height="130" fill="#3b82f6" rx="4" ry="4" />
+  <rect x="680" y="410" width="40" height="90" fill="#3b82f6" rx="4" ry="4" />
+  <rect x="740" y="390" width="40" height="110" fill="#3b82f6" rx="4" ry="4" />
+  
+  <!-- X-Axis Labels -->
+  <text x="330" y="520" font-family="Arial" font-size="12" fill="#64748b" text-anchor="middle">Jan</text>
+  <text x="390" y="520" font-family="Arial" font-size="12" fill="#64748b" text-anchor="middle">Feb</text>
+  <text x="450" y="520" font-family="Arial" font-size="12" fill="#64748b" text-anchor="middle">Mar</text>
+  <text x="510" y="520" font-family="Arial" font-size="12" fill="#64748b" text-anchor="middle">Apr</text>
+  <text x="570" y="520" font-family="Arial" font-size="12" fill="#64748b" text-anchor="middle">May</text>
+  <text x="630" y="520" font-family="Arial" font-size="12" fill="#64748b" text-anchor="middle">Jun</text>
+  <text x="690" y="520" font-family="Arial" font-size="12" fill="#64748b" text-anchor="middle">Jul</text>
+  <text x="750" y="520" font-family="Arial" font-size="12" fill="#64748b" text-anchor="middle">Aug</text>
+  
+  <!-- Expense Breakdown -->
+  <rect x="860" y="240" width="280" height="320" fill="#ffffff" rx="8" ry="8" stroke="#e2e8f0" stroke-width="1" />
+  <text x="880" y="270" font-family="Arial" font-size="18" font-weight="bold" fill="#334155">Expense Breakdown</text>
+  
+  <!-- Pie Chart -->
+  <circle cx="1000" cy="380" r="80" fill="none" stroke="#e2e8f0" stroke-width="1" />
+  
+  <!-- Pie Segments -->
+  <path d="M1000,380 L1000,300 A80,80 0 0,1 1069.3,345 Z" fill="#3b82f6" />
+  <path d="M1000,380 L1069.3,345 A80,80 0 0,1 1040,450 Z" fill="#10b981" />
+  <path d="M1000,380 L1040,450 A80,80 0 0,1 930,430 Z" fill="#f59e0b" />
+  <path d="M1000,380 L930,430 A80,80 0 0,1 950,320 Z" fill="#ef4444" />
+  <path d="M1000,380 L950,320 A80,80 0 0,1 1000,300 Z" fill="#8b5cf6" />
+  
+  <!-- Legend -->
+  <rect x="900" y="480" width="12" height="12" fill="#3b82f6" rx="2" ry="2" />
+  <text x="920" y="490" font-family="Arial" font-size="14" fill="#64748b">Housing (35%)</text>
+  
+  <rect x="900" y="500" width="12" height="12" fill="#10b981" rx="2" ry="2" />
+  <text x="920" y="510" font-family="Arial" font-size="14" fill="#64748b">Food (25%)</text>
+  
+  <rect x="900" y="520" width="12" height="12" fill="#f59e0b" rx="2" ry="2" />
+  <text x="920" y="530" font-family="Arial" font-size="14" fill="#64748b">Transport (20%)</text>
+  
+  <rect x="900" y="540" width="12" height="12" fill="#ef4444" rx="2" ry="2" />
+  <text x="920" y="550" font-family="Arial" font-size="14" fill="#64748b">Entertainment (15%)</text>
+  
+  <rect x="900" y="560" width="12" height="12" fill="#8b5cf6" rx="2" ry="2" />
+  <text x="920" y="570" font-family="Arial" font-size="14" fill="#64748b">Other (5%)</text>
+  
+  <!-- Recent Transactions -->
+  <rect x="260" y="580" width="880" height="180" fill="#ffffff" rx="8" ry="8" stroke="#e2e8f0" stroke-width="1" />
+  <text x="280" y="610" font-family="Arial" font-size="18" font-weight="bold" fill="#334155">Recent Transactions</text>
+  
+  <!-- Transaction List -->
+  <line x1="280" y1="630" x2="1100" y2="630" stroke="#e2e8f0" stroke-width="1" />
+  
+  <!-- Transaction 1 -->
+  <text x="280" y="655" font-family="Arial" font-size="14" fill="#334155">Grocery Shopping</text>
+  <text x="600" y="655" font-family="Arial" font-size="14" fill="#64748b">Aug 15, 2023</text>
+  <text x="1060" y="655" font-family="Arial" font-size="14" fill="#ef4444" text-anchor="end">-£85.40</text>
+  
+  <!-- Transaction 2 -->
+  <line x1="280" y1="670" x2="1100" y2="670" stroke="#e2e8f0" stroke-width="1" />
+  <text x="280" y="695" font-family="Arial" font-size="14" fill="#334155">Salary Deposit</text>
+  <text x="600" y="695" font-family="Arial" font-size="14" fill="#64748b">Aug 10, 2023</text>
+  <text x="1060" y="695" font-family="Arial" font-size="14" fill="#10b981" text-anchor="end">+£2,840.00</text>
+  
+  <!-- Transaction 3 -->
+  <line x1="280" y1="710" x2="1100" y2="710" stroke="#e2e8f0" stroke-width="1" />
+  <text x="280" y="735" font-family="Arial" font-size="14" fill="#334155">Electric Bill</text>
+  <text x="600" y="735" font-family="Arial" font-size="14" fill="#64748b">Aug 5, 2023</text>
+  <text x="1060" y="735" font-family="Arial" font-size="14" fill="#ef4444" text-anchor="end">-£124.30</text>
+</svg>
